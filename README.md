@@ -1,8 +1,8 @@
 # Isabel Conceição Sousa
 
-**Desenvolvimento de software | Inteligência artificial aplicada | Dados e automação**
+**Engenharia da Computação · Desenvolvimento de Software · Dados e IA · Pesquisa e Inovação**
 
-Bacharela em Ciência e Tecnologia e graduanda em Engenharia da Computação pela UFMA. Desenvolvo projetos acadêmicos e práticos de aplicações web, integração de sistemas, análise de dados e sistemas embarcados. Tenho interesse em transformar problemas reais em soluções úteis, documentadas e testáveis.
+Bacharela em Ciência e Tecnologia e graduanda em Engenharia da Computação pela Universidade Federal do Maranhão (UFMA), com especializações em andamento em Circuitos Digitais e Microeletrônica e em Análise de Dados e IA. Minha trajetória reúne desenvolvimento de software, análise de dados, automação, sistemas embarcados e participação em projetos de pesquisa e inovação. Busco transformar problemas reais em soluções fundamentadas, documentadas e testáveis.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Isabel%20Sousa-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/isabel-sousa-49b588197/)
 [![GitHub](https://img.shields.io/badge/GitHub-Repositórios-181717?style=flat-square&logo=github)](https://github.com/Isabel828?tab=repositories)
@@ -62,17 +62,36 @@ Simulador de ponto de venda com regras de desconto, validação das entradas e r
 
 As competências incluem estudos e experiências práticas; cada repositório descreve as tecnologias utilizadas e o estado real do projeto.
 
-## Formação e experiências
+## Formação acadêmica
 
-- **UFMA** — Bacharelado Interdisciplinar em Ciência e Tecnologia (concluído) e Engenharia da Computação (em andamento).
-- **BRISA / UEMA** — Residência em Tecnologias Avançadas.
-- **SECTI / FAPEMA** — Atuação com análise de dados, dashboards e relatórios.
-- **EmbarcaTech / IFMA** — Formação prática em sistemas embarcados e lógica digital.
-- **Equatorial Energia** — Participação em projeto de chatbot e automação.
+| Formação | Instituição | Situação |
+| --- | --- | --- |
+| Bacharelado Interdisciplinar em Ciência e Tecnologia | UFMA | Concluído em 2026 |
+| Engenharia da Computação | UFMA | Em andamento |
+| Especialização em Circuitos Digitais e Microeletrônica | UFMA | Em andamento |
+| Especialização em Análise de Dados e IA | UFMA | Em andamento |
 
-## Disponibilidade
+## Experiência prática e inovação
 
-Interesse em projetos freelance, estágio e oportunidades de nível inicial em desenvolvimento web, back-end, análise de dados, inteligência artificial e automação. São Luís – MA | Remoto.
+- **BRISA / UEMA — Residência em Tecnologias Avançadas:** desenvolvimento de aplicações e gestão documental com IA (REURB-Doc Flow).
+- **SECTI / FAPEMA:** análise de dados, elaboração de dashboards e relatórios, apoio a soluções digitais.
+- **EmbarcaTech / IFMA:** formação prática em software embarcado, microcontroladores e lógica digital.
+- **Equatorial Energia:** participação em projeto colaborativo de chatbot e automação.
+- **Katu Soluções:** participação no desenvolvimento de um protótipo de telemetria e visualização de dados para monitoramento de defensas marítimas (SmartFender).
+
+## Pesquisa e interesses acadêmicos
+
+- Inteligência artificial e aprendizado de máquina aplicados a problemas reais.
+- Engenharia de software, integração de sistemas e transformação digital.
+- Ciência de dados, monitoramento e visualização de indicadores.
+- Sistemas embarcados, IoT, FPGA e circuitos digitais.
+- Automação, controle e inovação tecnológica.
+
+## Oportunidades de interesse
+
+Aberta a oportunidades de emprego, estágio, bolsas de pesquisa e inovação, residências tecnológicas, projetos acadêmicos, colaboração científica e desenvolvimento freelance. Tenho interesse em atuar nas áreas de software, dados, inteligência artificial, automação e sistemas embarcados.
+
+**Localização:** São Luís – MA | Interesse em oportunidades presenciais na região e remotas.
 
 ---
 
