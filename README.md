@@ -36,6 +36,7 @@ Simulador de ponto de venda com regras de desconto, validação das entradas e r
 | Projeto | Descrição | Tecnologias |
 | --- | --- | --- |
 | [REURB-Doc Flow](https://github.com/Isabel828/UemaBrisas) | Protótipo de gestão de processos e documentos | React, TypeScript, Gemini, Django |
+| [Sistema de gerenciamento de academia](https://github.com/myriamnasc/projeto-academia-django) | Projeto colaborativo com contribuição em cancelamento de matrícula, validação de idade e mensalidade opcional ([PR #2](https://github.com/myriamnasc/projeto-academia-django/pull/2)) | Python, Django, API REST |
 | [GamerTeam Manager](https://github.com/Isabel828/GamerTeam-Manager-Projeto-Final) | Gerenciamento de jogadores e pontuações em CLI | JavaScript, Node.js |
 | [Gestão inteligente de falhas em alta tensão](https://github.com/Dsantos-rodrigues/Sistema-Inteligente-de-Gestao-de-Falhas-em-Alta-Tensao) | Projeto colaborativo de chatbot e automação | Python, n8n, Gemini |
 | [Desafio PDV](https://github.com/Isabel828/Desafio-PDV-Python) | Simulação de vendas, descontos e resumo financeiro | Python |
