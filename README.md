@@ -1,6 +1,6 @@
 ## Isabel Conceição Sousa
 
-**Dados · Inteligência Artificial · Automação · Desenvolvimento de Software**
+**Dados · Inteligência Artificial · Automação · Sistemas Embarcados**
 
 Graduanda em Engenharia da Computação pela UFMA e bacharela em Ciência e Tecnologia. Sou bolsista DTI-C/CNPq na KATU Soluções e tenho mais de um ano de experiência com dados, automação e IA aplicada, em projetos para a SECTI-MA, a Equatorial Energia (EmbarcaTech) e a residência BRISA/UEMA. Gosto de transformar processos manuais em soluções documentadas, testadas e com resultado mensurável.
 
@@ -14,12 +14,25 @@ São Luís – MA · Disponível para oportunidades remotas e presenciais
 
 | Projeto | O que resolve | Tecnologias |
 |---|---|---|
+| [Comunicador Assistivo](https://github.com/Isabel828/comunicador-assistivo-bitdoglab) | Pessoas que não conseguem falar enviam pedidos (água, dor, ajuda urgente) pelo joystick da BitDogLab ao celular do cuidador, via Wi-Fi | C, Raspberry Pi Pico W, lwIP, Python |
+| [Monitor de Ruído para Ambientes de Estudo](https://github.com/Isabel828/monitor-ruido-bitdoglab) | Mede o ruído em salas de aula com a BitDogLab, alerta quando o barulho alto é contínuo e gera um painel de dados | C, processamento de sinais, Python, Streamlit |
 | [Chatbot de Atendimento com IA](https://github.com/Isabel828/chatbot-atendimento-ia) | Triagem automática de pedidos por IA, painel de validação da equipe e registro em planilha sem digitação manual | TypeScript, Node.js, Express, LLM |
 | [Modelo de Risco de Crédito](https://github.com/Isabel828/modelo-risco-credito) | Previsão de inadimplência com comparação de modelos, métricas de mercado (AUC, KS, Gini) e simulador de score | Python, scikit-learn, Streamlit |
 | [Leitor de Documentos com OCR](https://github.com/Isabel828/leitor-documentos-ocr) | Extração automática de CNPJ, data e valor de recibos e notas, com exportação para Excel | Python, Tesseract, Streamlit, pandas |
 | [REURB-Doc Flow](https://github.com/Isabel828/UemaBrisas) | Gestão de processos e documentos de regularização fundiária com assistência de IA (BRISA/UEMA) | React, TypeScript, Django, Gemini |
 
-<a href="https://github.com/Isabel828/chatbot-atendimento-ia"><img src="https://raw.githubusercontent.com/Isabel828/chatbot-atendimento-ia/main/docs/painel.png" alt="Painel de validação do chatbot de atendimento" width="760"></a>
+<table>
+  <tr>
+    <td><a href="https://github.com/Isabel828/comunicador-assistivo-bitdoglab"><img src="https://raw.githubusercontent.com/Isabel828/comunicador-assistivo-bitdoglab/main/docs/navegacao.gif" alt="Comunicador assistivo na BitDogLab" width="240" height="240"></a></td>
+    <td><a href="https://github.com/Isabel828/monitor-ruido-bitdoglab"><img src="https://raw.githubusercontent.com/Isabel828/monitor-ruido-bitdoglab/main/docs/alerta.gif" alt="Monitor de ruído na BitDogLab" width="240" height="240"></a></td>
+    <td><a href="https://github.com/Isabel828/chatbot-atendimento-ia"><img src="https://raw.githubusercontent.com/Isabel828/chatbot-atendimento-ia/main/docs/painel.png" alt="Painel do chatbot de atendimento" width="240" height="240"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Comunicador Assistivo</td>
+    <td align="center">Monitor de Ruído</td>
+    <td align="center">Chatbot de Atendimento</td>
+  </tr>
+</table>
 
 ### Experiência
 
@@ -47,8 +60,8 @@ São Luís – MA · Disponível para oportunidades remotas e presenciais
 | Dados e IA | Python, pandas, scikit-learn, SQL, Power BI, Excel, OCR (Tesseract), LLMs (Gemini, OpenAI) |
 | Automação | n8n, integração de APIs, Python |
 | Desenvolvimento | TypeScript, JavaScript, Node.js, Express, React, Django, FastAPI, Streamlit |
-| Embarcados | C, Raspberry Pi Pico, MQTT, RFID, FPGA |
-| Ferramentas | Git, GitHub, pytest, VS Code |
+| Embarcados e IoT | C, Raspberry Pi Pico W (BitDogLab), Wi-Fi (lwIP), MQTT, ADC, PWM, PIO, I2C, RFID, FPGA |
+| Ferramentas | Git, GitHub, GitHub Actions, pytest, VS Code, CMake |
 
 ### Formação
 
