@@ -25,7 +25,7 @@ São Luís – MA · Disponível para oportunidades remotas e presenciais
   <tr>
     <td><a href="https://github.com/Isabel828/comunicador-assistivo-bitdoglab"><img src="https://raw.githubusercontent.com/Isabel828/comunicador-assistivo-bitdoglab/main/docs/navegacao.gif" alt="Comunicador assistivo na BitDogLab" width="240" height="240"></a></td>
     <td><a href="https://github.com/Isabel828/monitor-ruido-bitdoglab"><img src="https://raw.githubusercontent.com/Isabel828/monitor-ruido-bitdoglab/main/docs/alerta.gif" alt="Monitor de ruído na BitDogLab" width="240" height="240"></a></td>
-    <td><a href="https://github.com/Isabel828/chatbot-atendimento-ia"><img src="https://raw.githubusercontent.com/Isabel828/chatbot-atendimento-ia/main/docs/painel.png" alt="Painel do chatbot de atendimento" width="240" height="240"></a></td>
+    <td><a href="https://github.com/Isabel828/chatbot-atendimento-ia"><img src="https://raw.githubusercontent.com/Isabel828/chatbot-atendimento-ia/main/docs/painel.png" alt="Painel do chatbot de atendimento" width="240"></a></td>
   </tr>
   <tr>
     <td align="center">Comunicador Assistivo</td>
