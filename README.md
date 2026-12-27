@@ -10,6 +10,26 @@ São Luís – MA · Disponível para oportunidades remotas e presenciais
 [![Portfólio](https://img.shields.io/badge/Portfólio-isabel828.github.io-24292F?style=flat-square&logo=githubpages)](https://isabel828.github.io)
 [![E-mail](https://img.shields.io/badge/E--mail-isabelcsousa345%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:isabelcsousa345@gmail.com)
 
+### Atividade no GitHub
+
+**Últimos pull requests**
+
+<!-- ATIVIDADE:INICIO -->
+| Pull request | Descrição | Situação |
+|---|---|---|
+| [Isabel828#1](https://github.com/Isabel828/Isabel828/pull/1) | Atividade recente e animação das contribuições no perfil | Mesclado |
+| [analise-comercial-ecommerce#5](https://github.com/Isabel828/analise-comercial-ecommerce/pull/5) | Desempenho dos vendedores | Mesclado |
+| [isabel828.github.io#1](https://github.com/Isabel828/isabel828.github.io/pull/1) | Portfólio: novos resultados da Análise Comercial | Mesclado |
+| [analise-comercial-ecommerce#4](https://github.com/Isabel828/analise-comercial-ecommerce/pull/4) | Atraso por mês e prazo prometido x real | Mesclado |
+| [leitor-documentos-ocr#1](https://github.com/Isabel828/leitor-documentos-ocr/pull/1) | Testes automáticos no GitHub Actions | Mesclado |
+| [modelo-risco-credito#1](https://github.com/Isabel828/modelo-risco-credito/pull/1) | Testes automáticos no GitHub Actions | Mesclado |
+<!-- ATIVIDADE:FIM -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Isabel828/Isabel828/output/contribuicoes-escuro.svg">
+  <img alt="Animação das contribuições no GitHub" src="https://raw.githubusercontent.com/Isabel828/Isabel828/output/contribuicoes.svg">
+</picture>
+
 ### Projetos em destaque
 
 | Projeto | O que resolve | Tecnologias |
@@ -75,23 +95,3 @@ São Luís – MA · Disponível para oportunidades remotas e presenciais
 | Especialização em Ciência de Dados e IA | UFMA | Em andamento |
 | Especialização em Circuitos Digitais e Microeletrônica | UEMA | Em andamento (previsão: fev/2027) |
 | Bacharelado Interdisciplinar em Ciência e Tecnologia | UFMA | Concluído |
-
-### Atividade no GitHub
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Isabel828/Isabel828/output/contribuicoes-escuro.svg">
-  <img alt="Animação das contribuições no GitHub" src="https://raw.githubusercontent.com/Isabel828/Isabel828/output/contribuicoes.svg">
-</picture>
-
-**Últimos pull requests**
-
-<!-- ATIVIDADE:INICIO -->
-| Pull request | Descrição | Situação |
-|---|---|---|
-| [Isabel828#1](https://github.com/Isabel828/Isabel828/pull/1) | Atividade recente e animação das contribuições no perfil | Mesclado |
-| [analise-comercial-ecommerce#5](https://github.com/Isabel828/analise-comercial-ecommerce/pull/5) | Desempenho dos vendedores | Mesclado |
-| [isabel828.github.io#1](https://github.com/Isabel828/isabel828.github.io/pull/1) | Portfólio: novos resultados da Análise Comercial | Mesclado |
-| [analise-comercial-ecommerce#4](https://github.com/Isabel828/analise-comercial-ecommerce/pull/4) | Atraso por mês e prazo prometido x real | Mesclado |
-| [leitor-documentos-ocr#1](https://github.com/Isabel828/leitor-documentos-ocr/pull/1) | Testes automáticos no GitHub Actions | Mesclado |
-| [modelo-risco-credito#1](https://github.com/Isabel828/modelo-risco-credito/pull/1) | Testes automáticos no GitHub Actions | Mesclado |
-<!-- ATIVIDADE:FIM -->
