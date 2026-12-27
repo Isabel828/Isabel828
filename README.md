@@ -17,12 +17,12 @@ São Luís – MA · Disponível para oportunidades remotas e presenciais
 <!-- ATIVIDADE:INICIO -->
 | Pull request | Descrição | Situação |
 |---|---|---|
+| [Isabel828#2](https://github.com/Isabel828/Isabel828/pull/2) | Cores da animação e atividade no topo do perfil | Mesclado |
 | [Isabel828#1](https://github.com/Isabel828/Isabel828/pull/1) | Atividade recente e animação das contribuições no perfil | Mesclado |
 | [analise-comercial-ecommerce#5](https://github.com/Isabel828/analise-comercial-ecommerce/pull/5) | Desempenho dos vendedores | Mesclado |
 | [isabel828.github.io#1](https://github.com/Isabel828/isabel828.github.io/pull/1) | Portfólio: novos resultados da Análise Comercial | Mesclado |
 | [analise-comercial-ecommerce#4](https://github.com/Isabel828/analise-comercial-ecommerce/pull/4) | Atraso por mês e prazo prometido x real | Mesclado |
 | [leitor-documentos-ocr#1](https://github.com/Isabel828/leitor-documentos-ocr/pull/1) | Testes automáticos no GitHub Actions | Mesclado |
-| [modelo-risco-credito#1](https://github.com/Isabel828/modelo-risco-credito/pull/1) | Testes automáticos no GitHub Actions | Mesclado |
 <!-- ATIVIDADE:FIM -->
 
 <picture>
