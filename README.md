@@ -35,6 +35,9 @@ São Luís – MA · Disponível para oportunidades remotas e presenciais
 | Projeto | O que resolve | Tecnologias |
 |---|---|---|
 | [Análise Comercial de E-commerce](https://github.com/Isabel828/analise-comercial-ecommerce) | Diagnóstico de 96 mil pedidos reais: receita, atraso por estado, recompra e pagamentos, com recomendações de negócio | SQL, Python, pandas, Power BI |
+| [Balneabilidade das Praias de São Luís](https://github.com/Isabel828/balneabilidade-sao-luis) | Lê os laudos semanais da SEMA-MA (com OCR nos escaneados) e monta o histórico e o painel dos 22 pontos das praias, atualizado automaticamente | Python, OCR, pandas, Streamlit |
+| [Previsão de Demanda Semanal](https://github.com/Isabel828/previsao-demanda-ecommerce) | Previsão de pedidos por semana com validação walk-forward contra modelos simples e faixa para estoque de segurança | Python, scikit-learn |
+| [Comparador de Vaga x Currículo](https://github.com/Isabel828/comparador-vaga-curriculo) | Mostra quais requisitos da vaga o currículo cobre, o que falta e o que estudar | Python, Streamlit, LLM |
 | [Comunicador Assistivo](https://github.com/Isabel828/comunicador-assistivo-bitdoglab) | Pessoas que não conseguem falar enviam pedidos (água, dor, ajuda urgente) pelo joystick da BitDogLab ao celular do cuidador, via Wi-Fi | C, Raspberry Pi Pico W, lwIP, Python |
 | [Monitor de Ruído para Ambientes de Estudo](https://github.com/Isabel828/monitor-ruido-bitdoglab) | Mede o ruído em salas de aula com a BitDogLab, alerta quando o barulho alto é contínuo e gera um painel de dados | C, processamento de sinais, Python, Streamlit |
 | [Chatbot de Atendimento com IA](https://github.com/Isabel828/chatbot-atendimento-ia) | Triagem automática de pedidos por IA, painel de validação da equipe e registro em planilha sem digitação manual | TypeScript, Node.js, Express, LLM |
@@ -69,6 +72,7 @@ São Luís – MA · Disponível para oportunidades remotas e presenciais
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
+| [Estudos de SQL](https://github.com/Isabel828/estudos-sql) | 15 exercícios de SQL sobre dados reais de e-commerce, com correção automática | SQL, DuckDB |
 | [Desafio PDV](https://github.com/Isabel828/Desafio-PDV-Python) | Ponto de venda com regras de desconto, validação de entradas e cenários de teste | Python |
 | [GamerTeam Manager](https://github.com/Isabel828/GamerTeam-Manager-Projeto-Final) | Cadastro de jogadores e pontuações em linha de comando | JavaScript, Node.js |
 | [Gestão de academia](https://github.com/myriamnasc/projeto-academia-django) | Contribuição em projeto colaborativo: cancelamento de matrícula e validação de idade ([PR #2](https://github.com/myriamnasc/projeto-academia-django/pull/2)) | Python, Django, API REST |
