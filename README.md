@@ -14,6 +14,7 @@ São Luís – MA · Disponível para oportunidades remotas e presenciais
 
 | Projeto | O que resolve | Tecnologias |
 |---|---|---|
+| [Análise Comercial de E-commerce](https://github.com/Isabel828/analise-comercial-ecommerce) | Diagnóstico de 96 mil pedidos reais: receita, atraso por estado, recompra e pagamentos, com recomendações de negócio | SQL, Python, pandas, Power BI |
 | [Comunicador Assistivo](https://github.com/Isabel828/comunicador-assistivo-bitdoglab) | Pessoas que não conseguem falar enviam pedidos (água, dor, ajuda urgente) pelo joystick da BitDogLab ao celular do cuidador, via Wi-Fi | C, Raspberry Pi Pico W, lwIP, Python |
 | [Monitor de Ruído para Ambientes de Estudo](https://github.com/Isabel828/monitor-ruido-bitdoglab) | Mede o ruído em salas de aula com a BitDogLab, alerta quando o barulho alto é contínuo e gera um painel de dados | C, processamento de sinais, Python, Streamlit |
 | [Chatbot de Atendimento com IA](https://github.com/Isabel828/chatbot-atendimento-ia) | Triagem automática de pedidos por IA, painel de validação da equipe e registro em planilha sem digitação manual | TypeScript, Node.js, Express, LLM |
