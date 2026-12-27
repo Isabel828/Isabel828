@@ -20,6 +20,9 @@ São Luís – MA · Disponível para oportunidades remotas e presenciais
 | [Modelo de Risco de Crédito](https://github.com/Isabel828/modelo-risco-credito) | Previsão de inadimplência com comparação de modelos, métricas de mercado (AUC, KS, Gini) e simulador de score | Python, scikit-learn, Streamlit |
 | [Leitor de Documentos com OCR](https://github.com/Isabel828/leitor-documentos-ocr) | Extração automática de CNPJ, data e valor de recibos e notas, com exportação para Excel | Python, Tesseract, Streamlit, pandas |
 | [REURB-Doc Flow](https://github.com/Isabel828/UemaBrisas) | Gestão de processos e documentos de regularização fundiária com assistência de IA (BRISA/UEMA) | React, TypeScript, Django, Gemini |
+| [Orçamento de Aço](https://github.com/Isabel828/orcamento-aco) | Orçamentos para distribuidora de aço com cálculo de peso (NBR 7480), proposta em PDF e painel de vendas com conversão e motivos de perda ([demonstração](https://isabel828.github.io/orcamento-aco/)) | JavaScript |
+| [Gestão do Consultório](https://github.com/Isabel828/gestao-consultorio) | Agenda, retornos, estoque com validade e NPS para clínicas, com login por perfil ([demonstração](https://isabel828.github.io/gestao-consultorio/)) | JavaScript |
+| [DIO Agent na Prática](https://github.com/Isabel828/dio-agent-na-pratica) | Agente de IA configurado no Google Antigravity e usado para estudar conceitos, destravar desafio de SQL e planejar estudos | Agentes de IA, SQL |
 
 <table>
   <tr>
