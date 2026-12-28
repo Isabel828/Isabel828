@@ -17,12 +17,12 @@ São Luís – MA · Disponível para oportunidades remotas e presenciais
 <!-- ATIVIDADE:INICIO -->
 | Pull request | Descrição | Situação |
 |---|---|---|
-| [Isabel828#3](https://github.com/Isabel828/Isabel828/pull/3) | Animação com as cores verdes do GitHub | Mesclado |
-| [Isabel828#2](https://github.com/Isabel828/Isabel828/pull/2) | Cores da animação e atividade no topo do perfil | Mesclado |
-| [Isabel828#1](https://github.com/Isabel828/Isabel828/pull/1) | Atividade recente e animação das contribuições no perfil | Mesclado |
-| [analise-comercial-ecommerce#5](https://github.com/Isabel828/analise-comercial-ecommerce/pull/5) | Desempenho dos vendedores | Mesclado |
-| [isabel828.github.io#1](https://github.com/Isabel828/isabel828.github.io/pull/1) | Portfólio: novos resultados da Análise Comercial | Mesclado |
-| [analise-comercial-ecommerce#4](https://github.com/Isabel828/analise-comercial-ecommerce/pull/4) | Atraso por mês e prazo prometido x real | Mesclado |
+| [isabel828.github.io#25](https://github.com/Isabel828/isabel828.github.io/pull/25) | Comparador: carta de apresentação, currículo em Word, leitura de curr… | Mesclado |
+| [comparador-vaga-curriculo#18](https://github.com/Isabel828/comparador-vaga-curriculo/pull/18) | Carta de apresentação mais completa, currículo e carta em Word, leitu… | Aberto |
+| [comparador-vaga-curriculo#17](https://github.com/Isabel828/comparador-vaga-curriculo/pull/17) | Candidatura direta: envia o PDF por e-mail ou WhatsApp quando a vaga … | Mesclado |
+| [isabel828.github.io#24](https://github.com/Isabel828/isabel828.github.io/pull/24) | Comparador: candidatura direta por e-mail e WhatsApp | Mesclado |
+| [isabel828.github.io#23](https://github.com/Isabel828/isabel828.github.io/pull/23) | Comparador: boas-vindas no primeiro acesso | Mesclado |
+| [comparador-vaga-curriculo#16](https://github.com/Isabel828/comparador-vaga-curriculo/pull/16) | Primeiro acesso: boas-vindas com nome, área, nível, onde trabalhar e … | Mesclado |
 <!-- ATIVIDADE:FIM -->
 
 <picture>
