@@ -17,12 +17,12 @@ São Luís – MA · Disponível para oportunidades remotas e presenciais
 <!-- ATIVIDADE:INICIO -->
 | Pull request | Descrição | Situação |
 |---|---|---|
-| [isabel828.github.io#25](https://github.com/Isabel828/isabel828.github.io/pull/25) | Comparador: carta de apresentação, currículo em Word, leitura de curr… | Mesclado |
-| [comparador-vaga-curriculo#18](https://github.com/Isabel828/comparador-vaga-curriculo/pull/18) | Carta de apresentação mais completa, currículo e carta em Word, leitu… | Aberto |
-| [comparador-vaga-curriculo#17](https://github.com/Isabel828/comparador-vaga-curriculo/pull/17) | Candidatura direta: envia o PDF por e-mail ou WhatsApp quando a vaga … | Mesclado |
-| [isabel828.github.io#24](https://github.com/Isabel828/isabel828.github.io/pull/24) | Comparador: candidatura direta por e-mail e WhatsApp | Mesclado |
-| [isabel828.github.io#23](https://github.com/Isabel828/isabel828.github.io/pull/23) | Comparador: boas-vindas no primeiro acesso | Mesclado |
-| [comparador-vaga-curriculo#16](https://github.com/Isabel828/comparador-vaga-curriculo/pull/16) | Primeiro acesso: boas-vindas com nome, área, nível, onde trabalhar e … | Mesclado |
+| [comparador-vaga-curriculo#23](https://github.com/Isabel828/comparador-vaga-curriculo/pull/23) | Revisao clt iniciante | Mesclado |
+| [isabel828.github.io#32](https://github.com/Isabel828/isabel828.github.io/pull/32) | revisão item por item, CLT x PJ, modo estágio e Radar Vagas SLZ | Mesclado |
+| [comparador-vaga-curriculo#22](https://github.com/Isabel828/comparador-vaga-curriculo/pull/22) | Maranhão: SINE pela SETRES, FAPEMA e SECTI nas bolsas e seletivos, Ag… | Mesclado |
+| [isabel828.github.io#31](https://github.com/Isabel828/isabel828.github.io/pull/31) | Comparador: SETRES, FAPEMA, SECTI e Agiel; robô busca editais da FAPE… | Mesclado |
+| [isabel828.github.io#30](https://github.com/Isabel828/isabel828.github.io/pull/30) | Comparador: IEL, Super Estágios, Nube, Senac e Sistema S; robô busca … | Mesclado |
+| [comparador-vaga-curriculo#21](https://github.com/Isabel828/comparador-vaga-curriculo/pull/21) | Adicionar habilidades com permissão: lista do que falta, sugestão de … | Mesclado |
 <!-- ATIVIDADE:FIM -->
 
 <picture>
