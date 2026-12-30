@@ -17,12 +17,12 @@ São Luís – MA · Disponível para oportunidades remotas e presenciais
 <!-- ATIVIDADE:INICIO -->
 | Pull request | Descrição | Situação |
 |---|---|---|
+| [isabel828.github.io#34](https://github.com/Isabel828/isabel828.github.io/pull/34) | Comparador: modelo Destaque, preparo para entrevista, linha do tempo,… | Mesclado |
+| [comparador-vaga-curriculo#25](https://github.com/Isabel828/comparador-vaga-curriculo/pull/25) | Modelo Destaque, preparo para entrevista, linha do tempo, modo Só tes… | Aberto |
+| [isabel828.github.io#33](https://github.com/Isabel828/isabel828.github.io/pull/33) | Comparador: Empregare e Sicoob | Mesclado |
+| [comparador-vaga-curriculo#24](https://github.com/Isabel828/comparador-vaga-curriculo/pull/24) | Empregare (portal de vagas do Sicoob) nas buscas e na candidatura | Mesclado |
 | [comparador-vaga-curriculo#23](https://github.com/Isabel828/comparador-vaga-curriculo/pull/23) | Revisao clt iniciante | Mesclado |
 | [isabel828.github.io#32](https://github.com/Isabel828/isabel828.github.io/pull/32) | revisão item por item, CLT x PJ, modo estágio e Radar Vagas SLZ | Mesclado |
-| [comparador-vaga-curriculo#22](https://github.com/Isabel828/comparador-vaga-curriculo/pull/22) | Maranhão: SINE pela SETRES, FAPEMA e SECTI nas bolsas e seletivos, Ag… | Mesclado |
-| [isabel828.github.io#31](https://github.com/Isabel828/isabel828.github.io/pull/31) | Comparador: SETRES, FAPEMA, SECTI e Agiel; robô busca editais da FAPE… | Mesclado |
-| [isabel828.github.io#30](https://github.com/Isabel828/isabel828.github.io/pull/30) | Comparador: IEL, Super Estágios, Nube, Senac e Sistema S; robô busca … | Mesclado |
-| [comparador-vaga-curriculo#21](https://github.com/Isabel828/comparador-vaga-curriculo/pull/21) | Adicionar habilidades com permissão: lista do que falta, sugestão de … | Mesclado |
 <!-- ATIVIDADE:FIM -->
 
 <picture>
