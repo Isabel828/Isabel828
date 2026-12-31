@@ -17,12 +17,12 @@ São Luís – MA · Disponível para oportunidades remotas e presenciais
 <!-- ATIVIDADE:INICIO -->
 | Pull request | Descrição | Situação |
 |---|---|---|
-| [isabel828.github.io#34](https://github.com/Isabel828/isabel828.github.io/pull/34) | Comparador: modelo Destaque, preparo para entrevista, linha do tempo,… | Mesclado |
-| [comparador-vaga-curriculo#25](https://github.com/Isabel828/comparador-vaga-curriculo/pull/25) | Modelo Destaque, preparo para entrevista, linha do tempo, modo Só tes… | Aberto |
-| [isabel828.github.io#33](https://github.com/Isabel828/isabel828.github.io/pull/33) | Comparador: Empregare e Sicoob | Mesclado |
-| [comparador-vaga-curriculo#24](https://github.com/Isabel828/comparador-vaga-curriculo/pull/24) | Empregare (portal de vagas do Sicoob) nas buscas e na candidatura | Mesclado |
-| [comparador-vaga-curriculo#23](https://github.com/Isabel828/comparador-vaga-curriculo/pull/23) | Revisao clt iniciante | Mesclado |
-| [isabel828.github.io#32](https://github.com/Isabel828/isabel828.github.io/pull/32) | revisão item por item, CLT x PJ, modo estágio e Radar Vagas SLZ | Mesclado |
+| [isabel828.github.io#40](https://github.com/Isabel828/isabel828.github.io/pull/40) | Comunicador: envio confirmado pelo ntfy e modo de quem atende os pedidos | Mesclado |
+| [isabel828.github.io#39](https://github.com/Isabel828/isabel828.github.io/pull/39) | Comunicador: versão nova chega na hora, sem esperar a cópia antiga | Mesclado |
+| [isabel828.github.io#38](https://github.com/Isabel828/isabel828.github.io/pull/38) | Comunicador: nome e WhatsApp de quem recebe, com botões de ligar e ma… | Mesclado |
+| [isabel828.github.io#37](https://github.com/Isabel828/isabel828.github.io/pull/37) | Comunicador: envio pelo endereço do canal, convite para o app ntfy e … | Mesclado |
+| [isabel828.github.io#36](https://github.com/Isabel828/isabel828.github.io/pull/36) | Comunicador: pedir ajuda com um toque, versão em aplicativo do comuni… | Mesclado |
+| [comparador-vaga-curriculo#26](https://github.com/Isabel828/comparador-vaga-curriculo/pull/26) | Vaga pelo link, aviso que abre a vaga, envio no WhatsApp e botões de … | Mesclado |
 <!-- ATIVIDADE:FIM -->
 
 <picture>
